@@ -1,0 +1,5 @@
+{
+  "name": "Brick Breaker",
+  "description": "A classic HTML5 Canvas Brick Breaker game.",
+  "requestFramePermissions": []
+}
